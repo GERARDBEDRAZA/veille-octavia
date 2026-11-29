@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-28T15:11:12+02:00",
+ "generated_at": "2026-11-29T15:34:57+02:00",
  "title": "Octavia Exclusive Selection",
- "subtitle": "Actualisation du 28/11/2026 — priorité 1.5 TSI 110 kW BVM6 ; suivi parallèle 2.0 TDI 110 kW DSG7. Octavia IV restylée à hayon uniquement.",
+ "subtitle": "Actualisation du 29/11/2026 — priorité 1.5 TSI 110 kW BVM6 ; suivi parallèle 2.0 TDI 110 kW DSG7. Octavia IV restylée à hayon uniquement.",
  "coverage": {
   "domains": 115,
-  "ok": 108,
-  "ko": 7,
-  "pages": 680,
-  "own_site_ok": 94,
+  "ok": 111,
+  "ko": 4,
+  "pages": 708,
+  "own_site_ok": 100,
   "portal_ok": 51
  },
  "coverage_note": "Le passage combine une recherche indexée par domaine, l’ouverture des accueils et jusqu’à cinq liens de stock prioritaires par site, puis la lecture des annonces détectées. La pagination complète, les stocks chargés uniquement par JavaScript et les sites bloqués ne sont pas entièrement contrôlés. « Aucune offre retenue » ne signifie pas « aucun véhicule en stock ». La disponibilité physique n’a pas été confirmée auprès des vendeurs.",
@@ -851,18 +851,18 @@
      "result": "200"
     },
     {
-     "url": "https://www.autodobrovolny.cz/katalog/predvadeci/opel-vivaro-l1-m-panel-van-2-2-cdti-150k-mt6-46022",
-     "title": "Opel Vivaro L1 (M) Panel Van 2.2 CDTi 150k MT6/46022 - autodobrovolny.cz",
-     "result": "200"
-    },
-    {
      "url": "https://www.autodobrovolny.cz/katalog/predvadeci/opel-frontera-edition-electric-elektromotor-83kw-113k-00875",
      "title": "Opel Frontera Edition Electric Elektromotor (83kW/113k)/D234DK - autodobrovolny.cz",
      "result": "200"
     },
     {
-     "url": "https://www.autodobrovolny.cz/katalog/ojete/renault-trafic-equilibre-l2-blue-dci-150-mt6-p0888",
-     "title": "Renault Trafic Equilibre L2 Blue dCi 150 MT6/P0888 - autodobrovolny.cz",
+     "url": "https://www.autodobrovolny.cz/katalog/predvadeci/opel-vivaro-l1-m-panel-van-2-2-cdti-150k-mt6-46022",
+     "title": "Opel Vivaro L1 (M) Panel Van 2.2 CDTi 150k MT6/46022 - autodobrovolny.cz",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autodobrovolny.cz/katalog/ojete/mg-cyberster-gt-275kw-375k-041740",
+     "title": "MG Cyberster GT (275kW/375k) / 041740 - autodobrovolny.cz",
      "result": "200"
     }
    ],
@@ -1026,7 +1026,7 @@
      "result": "200"
     },
     {
-     "url": "https://hlavacek.cz/detail-vozu.php?slug=skoda-octavia-1-5-tsi-85kw-selection",
+     "url": "https://hlavacek.cz/detail-vozu.php?slug=skoda-octavia-2-0tsi-195kw-7a-rs",
      "title": "Škoda Octavia – ojetý vůz | AUTO Hlaváček",
      "result": "200"
     },
@@ -1092,6 +1092,11 @@
      "result": "200"
     },
     {
+     "url": "https://www.autohybes.cz/vozy-ihned-k-odberu/",
+     "title": "Skladové vozy Škoda, MG a Kia | Auto Hybeš",
+     "result": "200"
+    },
+    {
      "url": "https://hybes.skoda-auto.cz/skladove-vozy",
      "title": "Skladov&#xE9; vozy | &#x160;koda Auto a.s.",
      "result": "200"
@@ -1127,7 +1132,7 @@
      "result": "200"
     }
    ],
-   "pages": 12,
+   "pages": 13,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -1615,8 +1620,13 @@
    "checked": [
     {
      "url": "https://auto-styl.cz/",
-     "title": "https://auto-styl.cz/",
-     "result": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+     "title": "O nás | AUTO STYL - autorizovaný prodejce vozů",
+     "result": "200"
+    },
+    {
+     "url": "https://auto-styl.cz/2026/09/11/octavia_30let/",
+     "title": "Škoda Octavia edice 30 let | AUTO STYL - autorizovaný prodejce vozů",
+     "result": "200"
     },
     {
      "url": "https://auto-styl.skoda-auto.cz/skladove-vozy",
@@ -1664,10 +1674,10 @@
      "result": "200"
     }
    ],
-   "pages": 9,
-   "status": "Portail Škoda accessible, site propre injoignable · contrôle partiel du stock",
+   "pages": 11,
+   "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
-   "own_site_ok": false,
+   "own_site_ok": true,
    "portal_ok": true
   },
   {
@@ -1799,14 +1809,39 @@
    "checked": [
     {
      "url": "https://www.autocentrum-jc.cz/",
-     "title": "https://www.autocentrum-jc.cz/",
-     "result": "HTTP 403"
+     "title": "Prodej a servis vozů Škoda, VW, SEAT - AUTOCENTRUM Jičín",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autocentrum-jc.cz/nove-vozy/",
+     "title": "Nové vozy - AUTOCENTRUM Jičín",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autocentrum-jc.cz/nove-vozy/?karoserie=suv",
+     "title": "Nové vozy - AUTOCENTRUM Jičín",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autocentrum-jc.cz/nove-vozy/?karoserie=kombi",
+     "title": "Nové vozy - AUTOCENTRUM Jičín",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autocentrum-jc.cz/nove-vozy/?karoserie=hatchback",
+     "title": "Nové vozy - AUTOCENTRUM Jičín",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autocentrum-jc.cz/nove-vozy/?palivo=elektro,phev,hybrid",
+     "title": "Nové vozy - AUTOCENTRUM Jičín",
+     "result": "200"
     }
    ],
-   "pages": 0,
-   "status": "Non vérifiable · échec d’accès",
-   "reachable": false,
-   "own_site_ok": false,
+   "pages": 6,
+   "status": "Site propre accessible · contrôle partiel du stock",
+   "reachable": true,
+   "own_site_ok": true,
    "portal_ok": false
   },
   {
@@ -1923,8 +1958,18 @@
    "checked": [
     {
      "url": "https://www.autocentrumta.cz/",
-     "title": "https://www.autocentrumta.cz/",
-     "result": "HTTP 403"
+     "title": "Úvod - Autocentrum TA",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autocentrumta.cz/skladove-vozy/",
+     "title": "Skladové vozy - Autocentrum TA",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autocentrumta.cz/ojete-vozy-skoda-plus/",
+     "title": "Ojeté vozy Škoda Plus - Autocentrum TA",
+     "result": "200"
     },
     {
      "url": "https://autocentrum-ta.skoda-auto.cz/skladove-vozy",
@@ -1942,10 +1987,10 @@
      "result": "200"
     }
    ],
-   "pages": 3,
-   "status": "Portail Škoda accessible, site propre injoignable · contrôle partiel du stock",
+   "pages": 6,
+   "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
-   "own_site_ok": false,
+   "own_site_ok": true,
    "portal_ok": true
   },
   {
@@ -2233,14 +2278,39 @@
    "checked": [
     {
      "url": "https://www.srachta-autoservis.cz/",
-     "title": "https://www.srachta-autoservis.cz/",
-     "result": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+     "title": "�KODA, Autoservis �rachta s.r.o.",
+     "result": "200"
+    },
+    {
+     "url": "https://www.srachta-autoservis.cz/index.php?par=skladove_vozy_skoda&menu=skoda",
+     "title": "�KODA, Autoservis �rachta s.r.o.",
+     "result": "200"
+    },
+    {
+     "url": "https://www.srachta-autoservis.cz/index.php?par=skladove_vozy_skoda&amp;art=110&amp;menu=skoda",
+     "title": "�KODA, Autoservis �rachta s.r.o.",
+     "result": "200"
+    },
+    {
+     "url": "https://www.srachta-autoservis.cz/index.php?par=skladove_vozy_skoda&amp;art=112&amp;menu=skoda",
+     "title": "�KODA, Autoservis �rachta s.r.o.",
+     "result": "200"
+    },
+    {
+     "url": "https://www.srachta-autoservis.cz/index.php?par=skladove_vozy_skoda&amp;art=111&amp;menu=skoda",
+     "title": "�KODA, Autoservis �rachta s.r.o.",
+     "result": "200"
+    },
+    {
+     "url": "https://www.srachta-autoservis.cz/index.php?par=skladove_vozy_skoda&amp;art=107&amp;menu=skoda",
+     "title": "�KODA, Autoservis �rachta s.r.o.",
+     "result": "200"
     }
    ],
-   "pages": 0,
-   "status": "Non vérifiable · échec d’accès",
-   "reachable": false,
-   "own_site_ok": false,
+   "pages": 6,
+   "status": "Site propre accessible · contrôle partiel du stock",
+   "reachable": true,
+   "own_site_ok": true,
    "portal_ok": false
   },
   {
@@ -2478,14 +2548,9 @@
      "url": "https://www.direct-auto.cz/pages/akcni-operativni-leasing-na-zanovni-a-ojeta-auta",
      "title": "Akční operativní leasing na zánovní a ojetá auta &ndash; Direct auto",
      "result": "200"
-    },
-    {
-     "url": "https://www.direct-auto.cz/products/skoda-octavia-1-8-tsi-132-kw-ambition-plus",
-     "title": "Škoda Octavia 2018 1.8 TSI 143 243 km kombi | Direct auto",
-     "result": "200"
     }
    ],
-   "pages": 3,
+   "pages": 2,
    "status": "Site propre accessible · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -3184,6 +3249,11 @@
      "result": "200"
     },
     {
+     "url": "https://www.tukas.cz/akcni-nabidky/nove-volvo-xc40-xc60",
+     "title": "Nové Volvo XC40 a XC60 do výroby | Volvo TUkas - TUkas",
+     "result": "200"
+    },
+    {
      "url": "https://www.tukas.cz/akcni-nabidky/renault-business-days",
      "title": "Užitkové vozy Renault extra výhodně - TUkas",
      "result": "200"
@@ -3194,13 +3264,8 @@
      "result": "200"
     },
     {
-     "url": "https://www.tukas.cz/akcni-nabidky/nove-volvo-xc40-xc60",
-     "title": "Nové Volvo XC40 a XC60 do výroby | Volvo TUkas - TUkas",
-     "result": "200"
-    },
-    {
-     "url": "https://www.tukas.cz/akcni-nabidky/zimni-prislusenstvi-opel-se-slevou-30",
-     "title": "Zimní příslušenství Opel se slevou 30 % - TUkas",
+     "url": "https://www.tukas.cz/akcni-nabidky/akcni-edice-family",
+     "title": "Volkswagen Family – bohatá výbava za akční cenu - TUkas",
      "result": "200"
     },
     {
@@ -3237,14 +3302,39 @@
    "checked": [
     {
      "url": "https://www.vistacar.cz/",
-     "title": "https://www.vistacar.cz/",
-     "result": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+     "title": "Škoda, Hyundai - VISTA car - autorizovaný partner",
+     "result": "200"
+    },
+    {
+     "url": "https://www.vistacar.cz/skladove-vozy.html?form_id=filter&znacka%5B%5D=hyundai&model%5B%5D=i30-kombi&model%5B%5D=kona&model%5B%5D=tucson",
+     "title": "Skladové vozy - VISTA car",
+     "result": "200"
+    },
+    {
+     "url": "https://www.vistacar.cz/skladove-vozy-skoda.html",
+     "title": "Skladové vozy Škoda - VISTA car",
+     "result": "200"
+    },
+    {
+     "url": "https://www.vistacar.cz/skladove-vozy.html?form_id=filter&znacka%5B%5D=hyundai&model%5B%5D=i30-hatchback&model%5B%5D=i30-kombi",
+     "title": "Skladové vozy - VISTA car",
+     "result": "200"
+    },
+    {
+     "url": "https://www.vistacar.cz/ojete-vozy-hodonin.html",
+     "title": "Ojeté vozy Hodonín - VISTA car",
+     "result": "200"
+    },
+    {
+     "url": "https://www.vistacar.cz/ojete-vozy.html",
+     "title": "Ojeté vozy - VISTA car",
+     "result": "200"
     }
    ],
-   "pages": 0,
-   "status": "Non vérifiable · échec d’accès",
-   "reachable": false,
-   "own_site_ok": false,
+   "pages": 6,
+   "status": "Site propre accessible · contrôle partiel du stock",
+   "reachable": true,
+   "own_site_ok": true,
    "portal_ok": false
   },
   {
@@ -4204,8 +4294,33 @@
    "checked": [
     {
      "url": "https://www.autosport-kucera.cz/",
-     "title": "https://www.autosport-kucera.cz/",
-     "result": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+     "title": "AUTOSPORT KU&#x10C;ERA &#x2013; Liberec | &#x160;koda Auto a.s. | &#x160;koda Auto a.s.",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autosport-kucera.cz/skoda-octavia-edice-30-let",
+     "title": "AUTOSPORT KU&#x10C;ERA &#x2013; Liberec | &#x160;koda Auto a.s. | &#x160;koda Auto a.s.",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autosport-kucera.cz/nova-octavia-fleet",
+     "title": "AUTOSPORT KU&#x10C;ERA &#x2013; Liberec | &#x160;koda Auto a.s. | &#x160;koda Auto a.s.",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autosport-kucera.cz/skladove-vozy",
+     "title": "AUTOSPORT KU&#x10C;ERA &#x2013; Liberec | &#x160;koda Auto a.s. | &#x160;koda Auto a.s.",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autosport-kucera.cz/ojete-vozy",
+     "title": "AUTOSPORT KU&#x10C;ERA &#x2013; Liberec | &#x160;koda Auto a.s. | &#x160;koda Auto a.s.",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autosport-kucera.cz/nejpoctivejsi-servis-pro-vas-vuz",
+     "title": "AUTOSPORT KU&#x10C;ERA &#x2013; Liberec | &#x160;koda Auto a.s. | &#x160;koda Auto a.s.",
+     "result": "200"
     },
     {
      "url": "https://autosport.skoda-auto.cz/skladove-vozy",
@@ -4233,10 +4348,10 @@
      "result": "200"
     }
    ],
-   "pages": 5,
-   "status": "Portail Škoda accessible, site propre injoignable · contrôle partiel du stock",
+   "pages": 11,
+   "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
-   "own_site_ok": false,
+   "own_site_ok": true,
    "portal_ok": true
   },
   {
@@ -4922,17 +5037,12 @@
      "result": "200"
     },
     {
-     "url": "https://autoklever.skoda-auto.cz/ojete-vozy/skoda-octavia-top-selection/tmbar8nxxtm021496/471545",
-     "title": "&#x160;koda Octavia Top Selection | &#x160;koda Auto a.s.",
-     "result": "200"
-    },
-    {
      "url": "https://autoklever.skoda-auto.cz/ojete-vozy/skoda-octavia-top-selection/tmbjj8nx9ty033817/474703",
      "title": "&#x160;koda Octavia Top Selection | &#x160;koda Auto a.s.",
      "result": "200"
     }
    ],
-   "pages": 12,
+   "pages": 11,
    "status": "Portail Škoda accessible, site propre injoignable · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": false,
@@ -5016,7 +5126,7 @@
     {
      "url": "https://www.autoservisjindra.cz/",
      "title": "https://www.autoservisjindra.cz/",
-     "result": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+     "result": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>"
     },
     {
      "url": "https://autoservisjindra.skoda-auto.cz/skladove-vozy",
