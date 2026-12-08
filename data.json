@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-07T17:32:48+02:00",
+ "generated_at": "2026-12-08T17:38:59+02:00",
  "title": "Octavia Exclusive Selection",
- "subtitle": "Actualisation du 07/12/2026 — priorité 1.5 TSI 110 kW BVM6 ; suivi parallèle 2.0 TDI 110 kW DSG7. Octavia IV restylée à hayon uniquement.",
+ "subtitle": "Actualisation du 08/12/2026 — priorité 1.5 TSI 110 kW BVM6 ; suivi parallèle 2.0 TDI 110 kW DSG7. Octavia IV restylée à hayon uniquement.",
  "coverage": {
   "domains": 115,
   "ok": 111,
   "ko": 4,
-  "pages": 693,
-  "own_site_ok": 98,
+  "pages": 705,
+  "own_site_ok": 100,
   "portal_ok": 51
  },
  "coverage_note": "Le passage combine une recherche indexée par domaine, l’ouverture des accueils et jusqu’à cinq liens de stock prioritaires par site, puis la lecture des annonces détectées. La pagination complète, les stocks chargés uniquement par JavaScript et les sites bloqués ne sont pas entièrement contrôlés. « Aucune offre retenue » ne signifie pas « aucun véhicule en stock ». La disponibilité physique n’a pas été confirmée auprès des vendeurs.",
@@ -717,8 +717,8 @@
    "checked": [
     {
      "url": "https://www.autobrandys.cz/",
-     "title": "https://www.autobrandys.cz/",
-     "result": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+     "title": "AUTO Brandýs n/L. s.r.o. - Autorizovaný partner vozů Škoda a Ford",
+     "result": "200"
     },
     {
      "url": "https://autobrandys.skoda-auto.cz/skladove-vozy",
@@ -771,10 +771,10 @@
      "result": "200"
     }
    ],
-   "pages": 10,
-   "status": "Portail Škoda accessible, site propre injoignable · contrôle partiel du stock",
+   "pages": 11,
+   "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
-   "own_site_ok": false,
+   "own_site_ok": true,
    "portal_ok": true
   },
   {
@@ -807,8 +807,8 @@
      "result": "200"
     },
     {
-     "url": "https://branka.skoda-auto.cz/ojete-vozy/skoda-octavia-exclusive-selection/tmbar8nx8tm020086/249897",
-     "title": "&#x160;koda Octavia Exclusive Selection | &#x160;koda Auto a.s.",
+     "url": "https://branka.skoda-auto.cz/ojete-vozy/skoda-octavia-essence/tmbag8nx8tm037444/263623",
+     "title": "&#x160;koda Octavia Essence | &#x160;koda Auto a.s.",
      "result": "200"
     },
     {
@@ -817,8 +817,8 @@
      "result": "200"
     },
     {
-     "url": "https://branka.skoda-auto.cz/ojete-vozy/skoda-octavia-top-selection/tmbar8nx1tm020754/249898",
-     "title": "&#x160;koda Octavia Top Selection | &#x160;koda Auto a.s.",
+     "url": "https://branka.skoda-auto.cz/ojete-vozy/skoda-octavia-style/tmbjc7ne8j0348199/263530",
+     "title": "&#x160;koda Octavia Style | &#x160;koda Auto a.s.",
      "result": "200"
     },
     {
@@ -874,13 +874,13 @@
      "result": "200"
     },
     {
-     "url": "https://www.autodobrovolny.cz/katalog/predvadeci/opel-frontera-edition-electric-elektromotor-83kw-113k-00875",
-     "title": "Opel Frontera Edition Electric Elektromotor (83kW/113k)/D234DK - autodobrovolny.cz",
+     "url": "https://www.autodobrovolny.cz/katalog/predvadeci/opel-vivaro-l1-m-panel-van-2-2-cdti-150k-mt6-46022",
+     "title": "Opel Vivaro L1 (M) Panel Van 2.2 CDTi 150k MT6/46022 - autodobrovolny.cz",
      "result": "200"
     },
     {
-     "url": "https://www.autodobrovolny.cz/katalog/predvadeci/opel-vivaro-l1-m-panel-van-2-2-cdti-150k-mt6-46022",
-     "title": "Opel Vivaro L1 (M) Panel Van 2.2 CDTi 150k MT6/46022 - autodobrovolny.cz",
+     "url": "https://www.autodobrovolny.cz/katalog/predvadeci/opel-frontera-edition-electric-elektromotor-83kw-113k-00875",
+     "title": "Opel Frontera Edition Electric Elektromotor (83kW/113k)/D234DK - autodobrovolny.cz",
      "result": "200"
     },
     {
@@ -1057,14 +1057,9 @@
      "url": "https://hlavacek.skoda-auto.cz/ojete-vozy/skoda-octavia-selection/tmbja8nx5sy144380/256423",
      "title": "&#x160;koda Octavia Selection | &#x160;koda Auto a.s.",
      "result": "200"
-    },
-    {
-     "url": "https://hlavacek.skoda-auto.cz/ojete-vozy/skoda-octavia-style/tmbjj0nx2sy033299/256402",
-     "title": "&#x160;koda Octavia Style | &#x160;koda Auto a.s.",
-     "result": "200"
     }
    ],
-   "pages": 5,
+   "pages": 4,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -2033,8 +2028,33 @@
    "checked": [
     {
      "url": "https://www.autopodbaba.cz/",
-     "title": "https://www.autopodbaba.cz/",
-     "result": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+     "title": "Auto Podbabská - prodej a servis vozů Volkswagen a Škoda",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autopodbaba.cz/akcni-nabidky",
+     "title": "Akční nabídky Volkswagen, Audi, SEAT, Škoda, CUPRA | Auto Podbabská",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autopodbaba.cz/predvadeci-a-skladove-vozy",
+     "title": "Skladové vozy Volkswagen a Škoda | Auto Podbabská",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autopodbaba.cz/nove-vozy",
+     "title": "Nové vozy Volkswagen a Škoda | Auto Podbabská",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autopodbaba.cz/modely-volkswagen-uzitkove-vozy",
+     "title": "Volkswagen Užitkové vozy | Auto Podbabská",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autopodbaba.cz/nabidka-zamestnani",
+     "title": "Nabídka zaměstnání | Auto Podbabská",
+     "result": "200"
     },
     {
      "url": "https://podbabska.skoda-auto.cz/skladove-vozy",
@@ -2082,10 +2102,10 @@
      "result": "200"
     }
    ],
-   "pages": 9,
-   "status": "Portail Škoda accessible, site propre injoignable · contrôle partiel du stock",
+   "pages": 15,
+   "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
-   "own_site_ok": false,
+   "own_site_ok": true,
    "portal_ok": true
   },
   {
@@ -2743,8 +2763,8 @@
      "result": "200"
     },
     {
-     "url": "https://jene.cz/skoda-octavia-poprve-s-plne-hybridnim-pohonem-nabidne-vykon-az-125-kw/",
-     "title": "Škoda Octavia poprvé s plně hybridním pohonem. Nabídne výkon až 125 kW | Škoda JE &amp; NE",
+     "url": "https://jene.cz/nejlepsi-ojete-auto-do-300-400-a-500-tisic-jakou-skodu-vybrat/",
+     "title": "Ojeté auto do 300, 400 a 500 tisíc: jakou Škodu | JE &amp; NE",
      "result": "200"
     },
     {
@@ -2819,6 +2839,11 @@
      "result": "200"
     },
     {
+     "url": "https://karireal.skoda-auto.cz/ojete-vozy/skoda-octavia-rs/tmbau0nx8py150724/263569",
+     "title": "&#x160;koda Octavia RS | &#x160;koda Auto a.s.",
+     "result": "200"
+    },
+    {
      "url": "https://karireal.skoda-auto.cz/ojete-vozy/skoda-octavia-rs/tmbav0nx9tm019963/262571",
      "title": "&#x160;koda Octavia RS | &#x160;koda Auto a.s.",
      "result": "200"
@@ -2830,11 +2855,6 @@
     },
     {
      "url": "https://karireal.skoda-auto.cz/ojete-vozy/skoda-octavia-sportline/tmbar8nx0tm018252/262549",
-     "title": "&#x160;koda Octavia SportLine | &#x160;koda Auto a.s.",
-     "result": "200"
-    },
-    {
-     "url": "https://karireal.skoda-auto.cz/ojete-vozy/skoda-octavia-sportline/tmbjj8nx0ty011933/262569",
      "title": "&#x160;koda Octavia SportLine | &#x160;koda Auto a.s.",
      "result": "200"
     },
@@ -3010,12 +3030,32 @@
      "result": "200"
     },
     {
+     "url": "https://okim.skoda-auto.cz/ojete-vozy/skoda-octavia-selection/tmbjj8nx4ty058723/263511",
+     "title": "&#x160;koda Octavia Selection | &#x160;koda Auto a.s.",
+     "result": "200"
+    },
+    {
+     "url": "https://okim.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbag8nx7ry096650/263524",
+     "title": "&#x160;koda Octavia | &#x160;koda Auto a.s.",
+     "result": "200"
+    },
+    {
+     "url": "https://okim.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbar8nx0sm060158/263580",
+     "title": "&#x160;koda Octavia | &#x160;koda Auto a.s.",
+     "result": "200"
+    },
+    {
      "url": "https://okim.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbar8nx7sy012682/262694",
+     "title": "&#x160;koda Octavia | &#x160;koda Auto a.s.",
+     "result": "200"
+    },
+    {
+     "url": "https://okim.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbhe21z362240895/263522",
      "title": "&#x160;koda Octavia | &#x160;koda Auto a.s.",
      "result": "200"
     }
    ],
-   "pages": 6,
+   "pages": 10,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -3148,11 +3188,6 @@
      "result": "200"
     },
     {
-     "url": "https://prerost-a-svorc.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbar8nxxtm023393/250194",
-     "title": "&#x160;koda Octavia | &#x160;koda Auto a.s.",
-     "result": "200"
-    },
-    {
      "url": "https://prerost-a-svorc.skoda-auto.cz/ojete-vozy/skoda-octavia/tmblj0nx9py048432/250198",
      "title": "&#x160;koda Octavia | &#x160;koda Auto a.s.",
      "result": "200"
@@ -3163,7 +3198,7 @@
      "result": "200"
     }
    ],
-   "pages": 15,
+   "pages": 14,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -3257,18 +3292,8 @@
      "result": "200"
     },
     {
-     "url": "https://www.tukas.cz/akcni-nabidky/renault-business-days",
-     "title": "Užitkové vozy Renault extra výhodně - TUkas",
-     "result": "200"
-    },
-    {
-     "url": "https://www.tukas.cz/akcni-nabidky/dacia-hybrid-150-4x4",
-     "title": "Dacia Hybrid 150 4x4 - TUkas",
-     "result": "200"
-    },
-    {
-     "url": "https://www.tukas.cz/akcni-nabidky/zimni-prislusenstvi-opel-se-slevou-30",
-     "title": "Zimní příslušenství Opel se slevou 30 % - TUkas",
+     "url": "https://www.tukas.cz/akcni-nabidky/akcni-edice-family",
+     "title": "Volkswagen Family – bohatá výbava za akční cenu - TUkas",
      "result": "200"
     },
     {
@@ -3277,8 +3302,18 @@
      "result": "200"
     },
     {
-     "url": "https://www.tukas.cz/akcni-nabidky/akcni-edice-family",
-     "title": "Volkswagen Family – bohatá výbava za akční cenu - TUkas",
+     "url": "https://www.tukas.cz/akcni-nabidky/zimni-prislusenstvi-opel-se-slevou-30",
+     "title": "Zimní příslušenství Opel se slevou 30 % - TUkas",
+     "result": "200"
+    },
+    {
+     "url": "https://www.tukas.cz/akcni-nabidky/dacia-hybrid-150-4x4",
+     "title": "Dacia Hybrid 150 4x4 - TUkas",
+     "result": "200"
+    },
+    {
+     "url": "https://www.tukas.cz/akcni-nabidky/nove-volvo-xc40-xc60",
+     "title": "Nové Volvo XC40 a XC60 do výroby | Volvo TUkas - TUkas",
      "result": "200"
     }
    ],
@@ -3390,6 +3425,11 @@
      "result": "200"
     },
     {
+     "url": "https://brejla.skoda-auto.cz/ojete-vozy/skoda-octavia-scout/tmblk8nx4my128809/263549",
+     "title": "&#x160;koda Octavia Scout | &#x160;koda Auto a.s.",
+     "result": "200"
+    },
+    {
      "url": "https://brejla.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbar8nx7tm022802/250556",
      "title": "&#x160;koda Octavia | &#x160;koda Auto a.s.",
      "result": "200"
@@ -3430,7 +3470,7 @@
      "result": "200"
     }
    ],
-   "pages": 16,
+   "pages": 17,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -3695,6 +3735,11 @@
      "result": "200"
     },
     {
+     "url": "https://elso.skoda-auto.cz/ojete-vozy/skoda-octavia-style/tmbaj8nx4ry065180/249981",
+     "title": "&#x160;koda Octavia Style | &#x160;koda Auto a.s.",
+     "result": "200"
+    },
+    {
      "url": "https://elso.skoda-auto.cz/ojete-vozy/skoda-octavia-top-selection/tmbar8nx4tm010168/249993",
      "title": "&#x160;koda Octavia Top Selection | &#x160;koda Auto a.s.",
      "result": "200"
@@ -3710,7 +3755,7 @@
      "result": "200"
     }
    ],
-   "pages": 13,
+   "pages": 14,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -4408,8 +4453,8 @@
      "result": "200"
     },
     {
-     "url": "https://beno.skoda-auto.cz/ojete-vozy/skoda-octavia-rs-230/tmbae7ne6j0246152/255114",
-     "title": "&#x160;koda Octavia RS 230 | &#x160;koda Auto a.s.",
+     "url": "https://beno.skoda-auto.cz/ojete-vozy/skoda-octavia-rs/tmbak8nx8ry024239/263181",
+     "title": "&#x160;koda Octavia RS | &#x160;koda Auto a.s.",
      "result": "200"
     },
     {
@@ -5089,9 +5134,14 @@
      "url": "https://autoplusmost.skoda-auto.cz/skladove-vozy/skoda-octavia-sportline/tmbar8nx5vm008027/248303",
      "title": "&#x160;koda Octavia Sportline | &#x160;koda Auto a.s.",
      "result": "200"
+    },
+    {
+     "url": "https://autoplusmost.skoda-auto.cz/ojete-vozy/skoda-octavia-selection/tmbaa8nx1tm024164/263595",
+     "title": "&#x160;koda Octavia Selection | &#x160;koda Auto a.s.",
+     "result": "200"
     }
    ],
-   "pages": 5,
+   "pages": 6,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -5421,13 +5471,7 @@
  "footer": "Contrôle web du 10/10/2026. Priorité de vérification vendeur : disponibilité, carrosserie liftback restylée, BVM6/DSG7, finition exacte et fiche usine précisant DCC, attelage/Trailer Assist, tri-zone, HUD, Area View, Canton, Matrix et sièges.",
  "changes": {
   "new": [],
-  "gone": [
-   {
-    "dealer": "UNICAR",
-    "vin": "TMBAR8NX9SM052382",
-    "url": "https://unicar.skoda-auto.cz/ojete-vozy/skoda-octavia-selection/tmbar8nx9sm052382/452564"
-   }
-  ],
+  "gone": [],
   "price": []
  }
 }
