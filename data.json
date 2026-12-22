@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-21T14:00:21+02:00",
+ "generated_at": "2026-12-22T13:48:38+02:00",
  "title": "Octavia Exclusive Selection",
- "subtitle": "Actualisation du 21/12/2026 — priorité 1.5 TSI 110 kW BVM6 ; suivi parallèle 2.0 TDI 110 kW DSG7. Octavia IV restylée à hayon uniquement.",
+ "subtitle": "Actualisation du 22/12/2026 — priorité 1.5 TSI 110 kW BVM6 ; suivi parallèle 2.0 TDI 110 kW DSG7. Octavia IV restylée à hayon uniquement.",
  "coverage": {
   "domains": 115,
-  "ok": 110,
-  "ko": 5,
-  "pages": 711,
-  "own_site_ok": 99,
+  "ok": 107,
+  "ko": 8,
+  "pages": 703,
+  "own_site_ok": 96,
   "portal_ok": 51
  },
  "coverage_note": "Le passage combine une recherche indexée par domaine, l’ouverture des accueils et jusqu’à cinq liens de stock prioritaires par site, puis la lecture des annonces détectées. La pagination complète, les stocks chargés uniquement par JavaScript et les sites bloqués ne sont pas entièrement contrôlés. « Aucune offre retenue » ne signifie pas « aucun véhicule en stock ». La disponibilité physique n’a pas été confirmée auprès des vendeurs.",
@@ -568,19 +568,14 @@
    "checked": [
     {
      "url": "https://www.autobayer.cz/",
-     "title": "autobayer.cz",
-     "result": "200"
-    },
-    {
-     "url": "https://www.autobayer.cz/volkswagen-uzitkove-vozy/",
-     "title": "Volkswagen užitkové vozy | autobayer.cz",
-     "result": "200"
+     "title": "https://www.autobayer.cz/",
+     "result": "TimeoutError: The read operation timed out"
     }
    ],
-   "pages": 2,
-   "status": "Site propre accessible · contrôle partiel du stock",
-   "reachable": true,
-   "own_site_ok": true,
+   "pages": 0,
+   "status": "Non vérifiable · échec d’accès",
+   "reachable": false,
+   "own_site_ok": false,
    "portal_ok": false
   },
   {
@@ -705,7 +700,7 @@
      "result": "200"
     },
     {
-     "url": "https://auto3tecky.skoda-auto.cz/ojete-vozy/skoda-octavia-style/tmbls8nx5ny121174/264950",
+     "url": "https://auto3tecky.skoda-auto.cz/ojete-vozy/skoda-octavia-style/tmbjr8nx6py108360/251221",
      "title": "&#x160;koda Octavia Style | &#x160;koda Auto a.s.",
      "result": "200"
     }
@@ -746,11 +741,6 @@
      "result": "200"
     },
     {
-     "url": "https://autobrandys.skoda-auto.cz/ojete-vozy/skoda-octavia-selection/tmbar8nx8tm020590/256150",
-     "title": "&#x160;koda Octavia Selection | &#x160;koda Auto a.s.",
-     "result": "200"
-    },
-    {
      "url": "https://autobrandys.skoda-auto.cz/ojete-vozy/skoda-octavia-selection/tmbjg8nx5ty097111/256156",
      "title": "&#x160;koda Octavia Selection | &#x160;koda Auto a.s.",
      "result": "200"
@@ -766,7 +756,7 @@
      "result": "200"
     }
    ],
-   "pages": 9,
+   "pages": 8,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -797,11 +787,6 @@
      "result": "200"
     },
     {
-     "url": "https://branka.skoda-auto.cz/skladove-vozy/skoda-octavia-top-selection/tmbaa8nx3vm044872/267151",
-     "title": "&#x160;koda Octavia Top Selection | &#x160;koda Auto a.s.",
-     "result": "200"
-    },
-    {
      "url": "https://branka.skoda-auto.cz/ojete-vozy/skoda-octavia-exclusive-selection/tmbjr8nx7ty027765/266936",
      "title": "&#x160;koda Octavia Exclusive Selection | &#x160;koda Auto a.s.",
      "result": "200"
@@ -827,7 +812,7 @@
      "result": "200"
     }
    ],
-   "pages": 10,
+   "pages": 9,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -874,18 +859,18 @@
      "result": "200"
     },
     {
-     "url": "https://www.autodobrovolny.cz/katalog/predvadeci/opel-vivaro-l1-m-panel-van-2-2-cdti-150k-mt6-46022",
-     "title": "Opel Vivaro L1 (M) Panel Van 2.2 CDTi 150k MT6/46022 - autodobrovolny.cz",
-     "result": "200"
-    },
-    {
      "url": "https://www.autodobrovolny.cz/katalog/predvadeci/opel-frontera-edition-electric-elektromotor-83kw-113k-00875",
      "title": "Opel Frontera Edition Electric Elektromotor (83kW/113k)/D234DK - autodobrovolny.cz",
      "result": "200"
     },
     {
-     "url": "https://www.autodobrovolny.cz/katalog/ojete/mg-cyberster-gt-275kw-375k-041740",
-     "title": "MG Cyberster GT (275kW/375k) / 041740 - autodobrovolny.cz",
+     "url": "https://www.autodobrovolny.cz/katalog/predvadeci/opel-vivaro-l1-m-panel-van-2-2-cdti-150k-mt6-46022",
+     "title": "Opel Vivaro L1 (M) Panel Van 2.2 CDTi 150k MT6/46022 - autodobrovolny.cz",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autodobrovolny.cz/katalog/ojete/renault-trafic-equilibre-l2-blue-dci-150-mt6-p0888",
+     "title": "Renault Trafic Equilibre L2 Blue dCi 150 MT6/P0888 - autodobrovolny.cz",
      "result": "200"
     }
    ],
@@ -1049,7 +1034,7 @@
      "result": "200"
     },
     {
-     "url": "https://hlavacek.cz/detail-vozu.php?slug=skoda-octavia-2-0tdi-110-kw-combi-a7-style",
+     "url": "https://hlavacek.cz/detail-vozu.php?slug=skoda-octavia-1-5tsi-110kw-selection-m6",
      "title": "Škoda Octavia – ojetý vůz | AUTO Hlaváček",
      "result": "200"
     },
@@ -1244,39 +1229,14 @@
    "checked": [
     {
      "url": "https://www.autokapl.cz/",
-     "title": "Auto Kápl - Malé nepodřice | Písek | Strakonice",
-     "result": "200"
-    },
-    {
-     "url": "https://www.autokapl.cz/nove-vozy/skoda/",
-     "title": "Auto Kápl - Malé nepodřice | Písek | Strakonice",
-     "result": "200"
-    },
-    {
-     "url": "https://www.autokapl.cz/ojete-vozy/skoda/",
-     "title": "Auto Kápl - Malé nepodřice | Písek | Strakonice",
-     "result": "200"
-    },
-    {
-     "url": "https://www.autokapl.cz/nove-vozy/citroen/",
-     "title": "Auto Kápl - Malé nepodřice | Písek | Strakonice",
-     "result": "200"
-    },
-    {
-     "url": "https://www.autokapl.cz/ojete-vozy/citroen/",
-     "title": "Auto Kápl - Malé nepodřice | Písek | Strakonice",
-     "result": "200"
-    },
-    {
-     "url": "https://www.autokapl.cz/ojete-vozy/",
-     "title": "Auto Kápl - Malé nepodřice | Písek | Strakonice",
-     "result": "200"
+     "title": "https://www.autokapl.cz/",
+     "result": "TimeoutError: The read operation timed out"
     }
    ],
-   "pages": 6,
-   "status": "Site propre accessible · contrôle partiel du stock",
-   "reachable": true,
-   "own_site_ok": true,
+   "pages": 0,
+   "status": "Non vérifiable · échec d’accès",
+   "reachable": false,
+   "own_site_ok": false,
    "portal_ok": false
   },
   {
@@ -1318,6 +1278,11 @@
      "url": "https://mercia.skoda-auto.cz/ojete-vozy",
      "title": "Ojet&#xE9; vozy | &#x160;koda Auto a.s.",
      "result": "200"
+    },
+    {
+     "url": "https://mercia.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbap7ne0j0149474/251525",
+     "title": "https://mercia.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbap7ne0j0149474/251525",
+     "result": "HTTP 410"
     },
     {
      "url": "https://mercia.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbap7ne5j0206235/264433",
@@ -1591,7 +1556,7 @@
      "result": "200"
     },
     {
-     "url": "https://stepanek.skoda-auto.cz/ojete-vozy/skoda-octavia-rs/tmbav0nx9sy072489/267295",
+     "url": "https://stepanek.skoda-auto.cz/ojete-vozy/skoda-octavia-rs/tmbav0nx9sy072489/267518",
      "title": "&#x160;koda Octavia RS | &#x160;koda Auto a.s.",
      "result": "200"
     },
@@ -1880,14 +1845,9 @@
      "url": "https://lukas.skoda-auto.cz/ojete-vozy/skoda-octavia-style/tmbjg8nx6py017529/264616",
      "title": "&#x160;koda Octavia Style | &#x160;koda Auto a.s.",
      "result": "200"
-    },
-    {
-     "url": "https://lukas.skoda-auto.cz/ojete-vozy/skoda-octavia-top-selection/tmbaj8nx6sm015071/262259",
-     "title": "&#x160;koda Octavia Top Selection | &#x160;koda Auto a.s.",
-     "result": "200"
     }
    ],
-   "pages": 7,
+   "pages": 6,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -2140,14 +2100,39 @@
    "checked": [
     {
      "url": "https://www.automechanika.cz/",
-     "title": "https://www.automechanika.cz/",
-     "result": "URLError: <urlopen error timed out>"
+     "title": "Automechanika, a.s. Prostějov - prodej a servis vozidel značky Škoda - Automechanika, a.s. Prostějov",
+     "result": "200"
+    },
+    {
+     "url": "https://www.automechanika.cz/cs/akcni-nabidky",
+     "title": "Akční nabídky - Automechanika, a.s. Prostějov",
+     "result": "200"
+    },
+    {
+     "url": "https://www.automechanika.cz/cs/nove-vozy",
+     "title": "Nové vozy ŠKODA ihned k odběru - Automechanika, a.s. Prostějov",
+     "result": "200"
+    },
+    {
+     "url": "https://www.automechanika.cz/cs/ojete-vozy",
+     "title": "Automechanika, a.s. Prostějov",
+     "result": "200"
+    },
+    {
+     "url": "https://www.automechanika.cz/cs/ojete-vozy/aktualni-nabidka",
+     "title": "Prodej ojetých vozů - ŠKODA Plus - Automechanika, a.s. Prostějov",
+     "result": "200"
+    },
+    {
+     "url": "https://www.automechanika.cz/cs/ojete-vozy/jak-postupovat",
+     "title": "Profesionálně vybrané auto ŠKODA z druhé ruky - Automechanika, a.s. Prostějov",
+     "result": "200"
     }
    ],
-   "pages": 0,
-   "status": "Non vérifiable · échec d’accès",
-   "reachable": false,
-   "own_site_ok": false,
+   "pages": 6,
+   "status": "Site propre accessible · contrôle partiel du stock",
+   "reachable": true,
+   "own_site_ok": true,
    "portal_ok": false
   },
   {
@@ -2696,6 +2681,11 @@
      "result": "200"
     },
     {
+     "url": "https://horacke-autodruzstvo-trebic.skoda-auto.cz/ojete-vozy/skoda-octavia-selection/tmbaa8nx3tm023050/267480",
+     "title": "&#x160;koda Octavia Selection | &#x160;koda Auto a.s.",
+     "result": "200"
+    },
+    {
      "url": "https://horacke-autodruzstvo-trebic.skoda-auto.cz/ojete-vozy/skoda-octavia-sportline/tmbar8nx2tm012517/265421",
      "title": "&#x160;koda Octavia SportLine | &#x160;koda Auto a.s.",
      "result": "200"
@@ -2706,7 +2696,7 @@
      "result": "200"
     }
    ],
-   "pages": 13,
+   "pages": 14,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -2778,13 +2768,13 @@
      "result": "200"
     },
     {
-     "url": "https://je-ne.skoda-auto.cz/ojete-vozy/skoda-octavia-style/tmbjj7ne0l0107357/259918",
-     "title": "&#x160;koda Octavia Style | &#x160;koda Auto a.s.",
+     "url": "https://je-ne.skoda-auto.cz/ojete-vozy/skoda-octavia-ambition/tmbjr7ne9l0169364/267318",
+     "title": "&#x160;koda Octavia Ambition | &#x160;koda Auto a.s.",
      "result": "200"
     },
     {
-     "url": "https://je-ne.skoda-auto.cz/ojete-vozy/skoda-octavia-top-selection/tmbar8nx5tm008414/259917",
-     "title": "&#x160;koda Octavia Top Selection | &#x160;koda Auto a.s.",
+     "url": "https://je-ne.skoda-auto.cz/ojete-vozy/skoda-octavia-sportline/tmbar8nx4tm027486/267319",
+     "title": "&#x160;koda Octavia SportLine | &#x160;koda Auto a.s.",
      "result": "200"
     }
    ],
@@ -2897,14 +2887,14 @@
    "checked": [
     {
      "url": "https://www.liborsuchy.cz/",
-     "title": "Libor Suchý Autoprodejna",
-     "result": "200"
+     "title": "https://www.liborsuchy.cz/",
+     "result": "TimeoutError: The read operation timed out"
     }
    ],
-   "pages": 1,
-   "status": "Site propre accessible · contrôle partiel du stock",
-   "reachable": true,
-   "own_site_ok": true,
+   "pages": 0,
+   "status": "Non vérifiable · échec d’accès",
+   "reachable": false,
+   "own_site_ok": false,
    "portal_ok": false
   },
   {
@@ -3005,13 +2995,13 @@
      "result": "200"
     },
     {
-     "url": "https://okim.skoda-auto.cz/skladove-vozy/skoda-octavia-top-selection/tmbaz8nx2vm032169/264139",
-     "title": "&#x160;koda Octavia Top Selection | &#x160;koda Auto a.s.",
+     "url": "https://okim.skoda-auto.cz/skladove-vozy/skoda-octavia-selection/tmbay8nx3vm035021/267448",
+     "title": "&#x160;koda Octavia Selection | &#x160;koda Auto a.s.",
      "result": "200"
     },
     {
-     "url": "https://okim.skoda-auto.cz/ojete-vozy/skoda-octavia-bussines/tmbjr8nx4sy161745/266986",
-     "title": "&#x160;koda Octavia Bussines | &#x160;koda Auto a.s.",
+     "url": "https://okim.skoda-auto.cz/skladove-vozy/skoda-octavia-top-selection/tmbaz8nx2vm032169/264139",
+     "title": "&#x160;koda Octavia Top Selection | &#x160;koda Auto a.s.",
      "result": "200"
     },
     {
@@ -3252,18 +3242,18 @@
      "result": "200"
     },
     {
+     "url": "https://www.tukas.cz/akcni-nabidky/akcni-edice-family",
+     "title": "Volkswagen Family – bohatá výbava za akční cenu - TUkas",
+     "result": "200"
+    },
+    {
      "url": "https://www.tukas.cz/akcni-nabidky/zimni-prislusenstvi-opel-se-slevou-30",
      "title": "Zimní příslušenství Opel se slevou 30 % - TUkas",
      "result": "200"
     },
     {
-     "url": "https://www.tukas.cz/akcni-nabidky/nove-volvo-xc40-xc60",
-     "title": "Nové Volvo XC40 a XC60 do výroby | Volvo TUkas - TUkas",
-     "result": "200"
-    },
-    {
-     "url": "https://www.tukas.cz/akcni-nabidky/akcni-edice-family",
-     "title": "Volkswagen Family – bohatá výbava za akční cenu - TUkas",
+     "url": "https://www.tukas.cz/akcni-nabidky/renault-business-days",
+     "title": "Užitkové vozy Renault extra výhodně - TUkas",
      "result": "200"
     },
     {
@@ -3380,22 +3370,17 @@
      "result": "200"
     },
     {
-     "url": "https://brejla.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbjg8nx4py036337/267051",
-     "title": "&#x160;koda Octavia | &#x160;koda Auto a.s.",
-     "result": "200"
-    },
-    {
-     "url": "https://brejla.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbjj8nx2ry062228/265813",
-     "title": "&#x160;koda Octavia | &#x160;koda Auto a.s.",
-     "result": "200"
-    },
-    {
      "url": "https://brejla.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbjk8nx0py013491/266721",
      "title": "&#x160;koda Octavia | &#x160;koda Auto a.s.",
      "result": "200"
     },
     {
-     "url": "https://brejla.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbjr8nx9py107008/265814",
+     "url": "https://brejla.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbjr7nx5ny114898/267502",
+     "title": "&#x160;koda Octavia | &#x160;koda Auto a.s.",
+     "result": "200"
+    },
+    {
+     "url": "https://brejla.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbjw0nx7ry049929/267489",
      "title": "&#x160;koda Octavia | &#x160;koda Auto a.s.",
      "result": "200"
     },
@@ -3415,7 +3400,7 @@
      "result": "200"
     }
    ],
-   "pages": 16,
+   "pages": 15,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -3512,7 +3497,7 @@
      "result": "200"
     },
     {
-     "url": "https://cerveny.skoda-auto.cz/ojete-vozy/skoda-octavia-selection/tmbjg8nx5sy132017/250363",
+     "url": "https://cerveny.skoda-auto.cz/ojete-vozy/skoda-octavia-selection/tmbja8nx2ty035425/267512",
      "title": "&#x160;koda Octavia Selection | &#x160;koda Auto a.s.",
      "result": "200"
     },
@@ -3604,6 +3589,11 @@
      "result": "200"
     },
     {
+     "url": "https://color-design.skoda-auto.cz/skladove-vozy/skoda-octavia-sportline/tmbay8nx6vm045607/267408",
+     "title": "&#x160;koda Octavia Sportline | &#x160;koda Auto a.s.",
+     "result": "200"
+    },
+    {
      "url": "https://color-design.skoda-auto.cz/ojete-vozy/skoda-octavia-exclusive-selection/tmbct0nx4tm017939/256286",
      "title": "&#x160;koda Octavia Exclusive Selection | &#x160;koda Auto a.s.",
      "result": "200"
@@ -3624,7 +3614,7 @@
      "result": "200"
     }
    ],
-   "pages": 6,
+   "pages": 7,
    "status": "Portail Škoda accessible, site propre injoignable · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": false,
@@ -3675,6 +3665,11 @@
      "result": "200"
     },
     {
+     "url": "https://elso.skoda-auto.cz/ojete-vozy/skoda-octavia-exclusive-selection/tmbjr8nx0ty039806/267370",
+     "title": "&#x160;koda Octavia Exclusive Selection | &#x160;koda Auto a.s.",
+     "result": "200"
+    },
+    {
      "url": "https://elso.skoda-auto.cz/ojete-vozy/skoda-octavia-rs/tmbjv0nxxty016658/249996",
      "title": "&#x160;koda Octavia RS | &#x160;koda Auto a.s.",
      "result": "200"
@@ -3690,18 +3685,13 @@
      "result": "200"
     },
     {
-     "url": "https://elso.skoda-auto.cz/ojete-vozy/skoda-octavia-top-selection/tmbar8nx4tm010168/249993",
+     "url": "https://elso.skoda-auto.cz/ojete-vozy/skoda-octavia-top-selection/tmbar8nx4tm010168/267501",
      "title": "&#x160;koda Octavia Top Selection | &#x160;koda Auto a.s.",
      "result": "200"
     },
     {
      "url": "https://elso.skoda-auto.cz/ojete-vozy/skoda-octavia-top-selection/tmbjr8nx2sy104086/249999",
      "title": "&#x160;koda Octavia Top Selection | &#x160;koda Auto a.s.",
-     "result": "200"
-    },
-    {
-     "url": "https://elso.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbcj7ne8j0131248/249992",
-     "title": "&#x160;koda Octavia | &#x160;koda Auto a.s.",
      "result": "200"
     }
    ],
@@ -3861,14 +3851,9 @@
      "url": "https://strz.skoda-auto.cz/ojete-vozy/skoda-octavia-style/tmbar8nx9ry056578/262177",
      "title": "&#x160;koda Octavia Style | &#x160;koda Auto a.s.",
      "result": "200"
-    },
-    {
-     "url": "https://strz.skoda-auto.cz/ojete-vozy/skoda-octavia-top-selection/tmbjj0nxxsy039612/262170",
-     "title": "&#x160;koda Octavia Top Selection | &#x160;koda Auto a.s.",
-     "result": "200"
     }
    ],
-   "pages": 14,
+   "pages": 13,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -4161,9 +4146,14 @@
      "url": "https://f3k.skoda-auto.cz/ojete-vozy/skoda-octavia-first-edition/tmbaj8nx4sy006555/259774",
      "title": "&#x160;koda Octavia First Edition | &#x160;koda Auto a.s.",
      "result": "200"
+    },
+    {
+     "url": "https://f3k.skoda-auto.cz/ojete-vozy/skoda-octavia-style-plus/tmbjr8nx7py093416/267329",
+     "title": "&#x160;koda Octavia Style Plus | &#x160;koda Auto a.s.",
+     "result": "200"
     }
    ],
-   "pages": 10,
+   "pages": 11,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -4461,14 +4451,9 @@
      "url": "https://beno.skoda-auto.cz/ojete-vozy/skoda-octavia-style/tmbjj7ne0k0037180/266772",
      "title": "&#x160;koda Octavia Style | &#x160;koda Auto a.s.",
      "result": "200"
-    },
-    {
-     "url": "https://beno.skoda-auto.cz/ojete-vozy/skoda-octavia-style/tmbjr7nx2my186219/266769",
-     "title": "&#x160;koda Octavia Style | &#x160;koda Auto a.s.",
-     "result": "200"
     }
    ],
-   "pages": 11,
+   "pages": 10,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -4524,6 +4509,11 @@
      "result": "200"
     },
     {
+     "url": "https://dobe-car.skoda-auto.cz/ojete-vozy/skoda-octavia-selection/tmbaa8nx1tm071405/267330",
+     "title": "&#x160;koda Octavia Selection | &#x160;koda Auto a.s.",
+     "result": "200"
+    },
+    {
      "url": "https://dobe-car.skoda-auto.cz/ojete-vozy/skoda-octavia-selection/tmbag8nx2tm021093/266688",
      "title": "&#x160;koda Octavia Selection | &#x160;koda Auto a.s.",
      "result": "200"
@@ -4544,7 +4534,7 @@
      "result": "200"
     }
    ],
-   "pages": 13,
+   "pages": 14,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -4610,6 +4600,11 @@
      "result": "200"
     },
     {
+     "url": "https://horacke-autodruzstvo-trebic.skoda-auto.cz/ojete-vozy/skoda-octavia-selection/tmbaa8nx3tm023050/267480",
+     "title": "&#x160;koda Octavia Selection | &#x160;koda Auto a.s.",
+     "result": "200"
+    },
+    {
      "url": "https://horacke-autodruzstvo-trebic.skoda-auto.cz/ojete-vozy/skoda-octavia-sportline/tmbar8nx2tm012517/265421",
      "title": "&#x160;koda Octavia SportLine | &#x160;koda Auto a.s.",
      "result": "200"
@@ -4620,7 +4615,7 @@
      "result": "200"
     }
    ],
-   "pages": 13,
+   "pages": 14,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -4769,11 +4764,6 @@
      "result": "200"
     },
     {
-     "url": "https://unicar.skoda-auto.cz/skladove-vozy/skoda-octavia-selection/tmbaz8nx9vm036140/263787",
-     "title": "&#x160;koda Octavia Selection | &#x160;koda Auto a.s.",
-     "result": "200"
-    },
-    {
      "url": "https://unicar.skoda-auto.cz/ojete-vozy/skoda-octavia-essence/tmbag8nx0sm012391/255638",
      "title": "&#x160;koda Octavia Essence | &#x160;koda Auto a.s.",
      "result": "200"
@@ -4789,7 +4779,7 @@
      "result": "200"
     }
    ],
-   "pages": 13,
+   "pages": 12,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -5202,11 +5192,6 @@
      "result": "200"
     },
     {
-     "url": "https://autoservisjindra.skoda-auto.cz/skladove-vozy/skoda-octavia-style/tmbar8nx9ry026562/246919",
-     "title": "&#x160;koda Octavia Style | &#x160;koda Auto a.s.",
-     "result": "200"
-    },
-    {
      "url": "https://autoservisjindra.skoda-auto.cz/ojete-vozy/skoda-octavia-rs/tmbju8nx7ry155396/254904",
      "title": "&#x160;koda Octavia RS | &#x160;koda Auto a.s.",
      "result": "200"
@@ -5232,7 +5217,7 @@
      "result": "200"
     }
    ],
-   "pages": 8,
+   "pages": 7,
    "status": "Portail Škoda accessible, site propre injoignable · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": false,
@@ -5322,14 +5307,14 @@
    "checked": [
     {
      "url": "https://www.frolik.cz/",
-     "title": "Karel Frolík - Autoservis | Autorizovaný prodej a servis vozů Škoda a Volkswagen osobní a užitkové vozy",
-     "result": "200"
+     "title": "https://www.frolik.cz/",
+     "result": "TimeoutError: The read operation timed out"
     }
    ],
-   "pages": 1,
-   "status": "Site propre accessible · contrôle partiel du stock",
-   "reachable": true,
-   "own_site_ok": true,
+   "pages": 0,
+   "status": "Non vérifiable · échec d’accès",
+   "reachable": false,
+   "own_site_ok": false,
    "portal_ok": false
   },
   {
@@ -5362,17 +5347,12 @@
      "result": "200"
     },
     {
-     "url": "https://pp-autocentrum.skoda-auto.cz/ojete-vozy/skoda-octavia-rs-challenge/tmbau0nx8py009667/266255",
-     "title": "&#x160;koda Octavia RS Challenge | &#x160;koda Auto a.s.",
-     "result": "200"
-    },
-    {
      "url": "https://pp-autocentrum.skoda-auto.cz/ojete-vozy/skoda-octavia-top-selection/tmbjj8nx6ty057556/267000",
      "title": "&#x160;koda Octavia Top Selection | &#x160;koda Auto a.s.",
      "result": "200"
     }
    ],
-   "pages": 6,
+   "pages": 5,
    "status": "Portail Škoda accessible, site propre injoignable · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": false,
