@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-25T13:41:43+02:00",
+ "generated_at": "2026-12-26T13:08:59+02:00",
  "title": "Octavia Exclusive Selection",
- "subtitle": "Actualisation du 25/12/2026 — priorité 1.5 TSI 110 kW BVM6 ; suivi parallèle 2.0 TDI 110 kW DSG7. Octavia IV restylée à hayon uniquement.",
+ "subtitle": "Actualisation du 26/12/2026 — priorité 1.5 TSI 110 kW BVM6 ; suivi parallèle 2.0 TDI 110 kW DSG7. Octavia IV restylée à hayon uniquement.",
  "coverage": {
   "domains": 115,
-  "ok": 110,
-  "ko": 5,
-  "pages": 712,
-  "own_site_ok": 99,
+  "ok": 111,
+  "ko": 4,
+  "pages": 715,
+  "own_site_ok": 100,
   "portal_ok": 51
  },
  "coverage_note": "Le passage combine une recherche indexée par domaine, l’ouverture des accueils et jusqu’à cinq liens de stock prioritaires par site, puis la lecture des annonces détectées. La pagination complète, les stocks chargés uniquement par JavaScript et les sites bloqués ne sont pas entièrement contrôlés. « Aucune offre retenue » ne signifie pas « aucun véhicule en stock ». La disponibilité physique n’a pas été confirmée auprès des vendeurs.",
@@ -870,18 +870,18 @@
      "result": "200"
     },
     {
-     "url": "https://www.autodobrovolny.cz/katalog/predvadeci/opel-frontera-edition-electric-elektromotor-83kw-113k-00875",
-     "title": "Opel Frontera Edition Electric Elektromotor (83kW/113k)/D234DK - autodobrovolny.cz",
-     "result": "200"
-    },
-    {
      "url": "https://www.autodobrovolny.cz/katalog/predvadeci/opel-vivaro-l1-m-panel-van-2-2-cdti-150k-mt6-46022",
      "title": "Opel Vivaro L1 (M) Panel Van 2.2 CDTi 150k MT6/46022 - autodobrovolny.cz",
      "result": "200"
     },
     {
-     "url": "https://www.autodobrovolny.cz/katalog/ojete/mg-cyberster-gt-275kw-375k-041740",
-     "title": "MG Cyberster GT (275kW/375k) / 041740 - autodobrovolny.cz",
+     "url": "https://www.autodobrovolny.cz/katalog/predvadeci/opel-frontera-edition-electric-elektromotor-83kw-113k-00875",
+     "title": "Opel Frontera Edition Electric Elektromotor (83kW/113k)/D234DK - autodobrovolny.cz",
+     "result": "200"
+    },
+    {
+     "url": "https://www.autodobrovolny.cz/katalog/ojete/renault-trafic-equilibre-l2-blue-dci-150-mt6-p0888",
+     "title": "Renault Trafic Equilibre L2 Blue dCi 150 MT6/P0888 - autodobrovolny.cz",
      "result": "200"
     }
    ],
@@ -897,27 +897,7 @@
    "checked": [
     {
      "url": "https://dryml.cz",
-     "title": "AUTO DRYML a.s.",
-     "result": "200"
-    },
-    {
-     "url": "https://dryml.cz/akcni-nabidky",
-     "title": "Akční nabídky",
-     "result": "200"
-    },
-    {
-     "url": "https://dryml.cz/vozy-ihned-k-dodani",
-     "title": "Vozy ihned k dodání",
-     "result": "200"
-    },
-    {
-     "url": "https://dryml.cz/nove-vozy",
-     "title": "Nové vozy",
-     "result": "200"
-    },
-    {
-     "url": "http://dryml.cz/akcni-nabidky",
-     "title": "Akční nabídky",
+     "title": "https://dryml.cz",
      "result": "200"
     },
     {
@@ -936,7 +916,7 @@
      "result": "200"
     }
    ],
-   "pages": 8,
+   "pages": 4,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -1045,6 +1025,11 @@
      "result": "200"
     },
     {
+     "url": "https://hlavacek.cz/detail-vozu.php?slug=skoda-octavia-1-5tsi-110kw-combi-selection",
+     "title": "Škoda Octavia – ojetý vůz | AUTO Hlaváček",
+     "result": "200"
+    },
+    {
      "url": "https://hlavacek.skoda-auto.cz/skladove-vozy",
      "title": "Skladov&#xE9; vozy | &#x160;koda Auto a.s.",
      "result": "200"
@@ -1065,7 +1050,7 @@
      "result": "200"
     }
    ],
-   "pages": 5,
+   "pages": 6,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -2136,14 +2121,39 @@
    "checked": [
     {
      "url": "https://www.automechanika.cz/",
-     "title": "https://www.automechanika.cz/",
-     "result": "URLError: <urlopen error timed out>"
+     "title": "Automechanika, a.s. Prostějov - prodej a servis vozidel značky Škoda - Automechanika, a.s. Prostějov",
+     "result": "200"
+    },
+    {
+     "url": "https://www.automechanika.cz/cs/akcni-nabidky",
+     "title": "Akční nabídky - Automechanika, a.s. Prostějov",
+     "result": "200"
+    },
+    {
+     "url": "https://www.automechanika.cz/cs/nove-vozy",
+     "title": "Nové vozy ŠKODA ihned k odběru - Automechanika, a.s. Prostějov",
+     "result": "200"
+    },
+    {
+     "url": "https://www.automechanika.cz/cs/ojete-vozy",
+     "title": "Automechanika, a.s. Prostějov",
+     "result": "200"
+    },
+    {
+     "url": "https://www.automechanika.cz/cs/ojete-vozy/aktualni-nabidka",
+     "title": "Prodej ojetých vozů - ŠKODA Plus - Automechanika, a.s. Prostějov",
+     "result": "200"
+    },
+    {
+     "url": "https://www.automechanika.cz/cs/ojete-vozy/jak-postupovat",
+     "title": "Profesionálně vybrané auto ŠKODA z druhé ruky - Automechanika, a.s. Prostějov",
+     "result": "200"
     }
    ],
-   "pages": 0,
-   "status": "Non vérifiable · échec d’accès",
-   "reachable": false,
-   "own_site_ok": false,
+   "pages": 6,
+   "status": "Site propre accessible · contrôle partiel du stock",
+   "reachable": true,
+   "own_site_ok": true,
    "portal_ok": false
   },
   {
@@ -2171,12 +2181,12 @@
      "result": "200"
     },
     {
-     "url": "https://autonova.cz/nabidka-vozidel?condition=NEW",
-     "title": "Nabídka vozidel - Autonova Brno",
+     "url": "https://autonova.cz/cars/2373-skoda-octavia-2-0-tsi-140kw-sportline-4x4",
+     "title": "Škoda Octavia 2.0 TSi 140kW SportLine 4x4 / Autonova Brno",
      "result": "200"
     },
     {
-     "url": "https://autonova.cz/nabidka-vozidel?condition[0]=USED&amp;condition[1]=EX_DEMO",
+     "url": "https://autonova.cz/nabidka-vozidel?condition=NEW",
      "title": "Nabídka vozidel - Autonova Brno",
      "result": "200"
     }
@@ -3268,8 +3278,8 @@
      "result": "200"
     },
     {
-     "url": "https://www.tukas.cz/akcni-nabidky/nove-volvo-xc40-xc60",
-     "title": "Nové Volvo XC40 a XC60 do výroby | Volvo TUkas - TUkas",
+     "url": "https://www.tukas.cz/tukas-ojete-vozy/vykup-vozu",
+     "title": "Výkup vozů všech značek | Rychlé a férové jednání | TUkas Praha - TUkas",
      "result": "200"
     },
     {
@@ -3278,8 +3288,8 @@
      "result": "200"
     },
     {
-     "url": "https://www.tukas.cz/tukas-ojete-vozy/vykup-vozu",
-     "title": "Výkup vozů všech značek | Rychlé a férové jednání | TUkas Praha - TUkas",
+     "url": "https://www.tukas.cz/akcni-nabidky/nove-volvo-xc40-xc60",
+     "title": "Nové Volvo XC40 a XC60 do výroby | Volvo TUkas - TUkas",
      "result": "200"
     },
     {
