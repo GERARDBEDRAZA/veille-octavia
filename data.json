@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T13:08:59+02:00",
+ "generated_at": "2026-12-27T13:19:57+02:00",
  "title": "Octavia Exclusive Selection",
- "subtitle": "Actualisation du 26/12/2026 — priorité 1.5 TSI 110 kW BVM6 ; suivi parallèle 2.0 TDI 110 kW DSG7. Octavia IV restylée à hayon uniquement.",
+ "subtitle": "Actualisation du 27/12/2026 — priorité 1.5 TSI 110 kW BVM6 ; suivi parallèle 2.0 TDI 110 kW DSG7. Octavia IV restylée à hayon uniquement.",
  "coverage": {
   "domains": 115,
   "ok": 111,
@@ -640,16 +640,6 @@
      "result": "200"
     },
     {
-     "url": "https://auto-poly.cz/nabidka-vozidel?condition[0]=USED&amp;condition[1]=EX_DEMO",
-     "title": "Nabídka vozidel - Auto - Poly",
-     "result": "200"
-    },
-    {
-     "url": "https://auto-poly.cz/nabidka-vozidel?condition=NEW",
-     "title": "Nabídka vozidel - Auto - Poly",
-     "result": "200"
-    },
-    {
      "url": "https://auto-poly.cz/cars/2692-skoda-octavia-rs-rs-2-0-tsi-195-kw-7-stup-automat",
      "title": "Škoda Octavia RS RS 2.0 TSI 195 kW 7 - stup. automat. / Auto - Poly",
      "result": "200"
@@ -657,6 +647,16 @@
     {
      "url": "https://auto-poly.cz/cars/2725-skoda-octavia-top-selection-1-5-tsi-110-kw-7-stup-automat",
      "title": "Škoda Octavia Top Selection 1.5 TSI 110 kW 7-stup. automat. / Auto - Poly",
+     "result": "200"
+    },
+    {
+     "url": "https://auto-poly.cz/cars/2748-skoda-octavia-combi-classic-2-0-tdi-85-kw-6-stup-mech",
+     "title": "Škoda Octavia Combi Classic 2.0 TDI 85 kW 6-stup. mech. / Auto - Poly",
+     "result": "200"
+    },
+    {
+     "url": "https://auto-poly.cz/cars/2825-skoda-octavia-2-0-tdi-110-kw-top-selection",
+     "title": "Škoda Octavia 2.0 TDI 110 kW Top Selection / Auto - Poly",
      "result": "200"
     }
    ],
@@ -871,7 +871,7 @@
     },
     {
      "url": "https://www.autodobrovolny.cz/katalog/predvadeci/opel-vivaro-l1-m-panel-van-2-2-cdti-150k-mt6-46022",
-     "title": "Opel Vivaro L1 (M) Panel Van 2.2 CDTi 150k MT6/46022 - autodobrovolny.cz",
+     "title": "Opel Vivaro L1 (M) Panel Van 2.2 CDTi 150k MT6/DEMO-46022 - autodobrovolny.cz",
      "result": "200"
     },
     {
@@ -880,8 +880,8 @@
      "result": "200"
     },
     {
-     "url": "https://www.autodobrovolny.cz/katalog/ojete/renault-trafic-equilibre-l2-blue-dci-150-mt6-p0888",
-     "title": "Renault Trafic Equilibre L2 Blue dCi 150 MT6/P0888 - autodobrovolny.cz",
+     "url": "https://www.autodobrovolny.cz/katalog/ojete/mg-cyberster-gt-275kw-375k-041740",
+     "title": "MG Cyberster GT (375kW/510k)/ZPR-041740 - autodobrovolny.cz",
      "result": "200"
     }
    ],
@@ -1025,7 +1025,7 @@
      "result": "200"
     },
     {
-     "url": "https://hlavacek.cz/detail-vozu.php?slug=skoda-octavia-1-5tsi-110kw-combi-selection",
+     "url": "https://hlavacek.cz/detail-vozu.php?slug=skoda-octavia-com-sty-1-5-tsi-110kw-m6f",
      "title": "Škoda Octavia – ojetý vůz | AUTO Hlaváček",
      "result": "200"
     },
@@ -2181,12 +2181,12 @@
      "result": "200"
     },
     {
-     "url": "https://autonova.cz/cars/2373-skoda-octavia-2-0-tsi-140kw-sportline-4x4",
-     "title": "Škoda Octavia 2.0 TSi 140kW SportLine 4x4 / Autonova Brno",
+     "url": "https://autonova.cz/nabidka-vozidel?condition=NEW",
+     "title": "Nabídka vozidel - Autonova Brno",
      "result": "200"
     },
     {
-     "url": "https://autonova.cz/nabidka-vozidel?condition=NEW",
+     "url": "https://autonova.cz/nabidka-vozidel?condition[0]=USED&amp;condition[1]=EX_DEMO",
      "title": "Nabídka vozidel - Autonova Brno",
      "result": "200"
     }
@@ -3273,18 +3273,13 @@
      "result": "200"
     },
     {
-     "url": "https://www.tukas.cz/akcni-nabidky/zimni-prislusenstvi-opel-se-slevou-30",
-     "title": "Zimní příslušenství Opel se slevou 30 % - TUkas",
-     "result": "200"
-    },
-    {
-     "url": "https://www.tukas.cz/tukas-ojete-vozy/vykup-vozu",
-     "title": "Výkup vozů všech značek | Rychlé a férové jednání | TUkas Praha - TUkas",
-     "result": "200"
-    },
-    {
      "url": "https://www.tukas.cz/akcni-nabidky/akcni-edice-family",
      "title": "Volkswagen Family – bohatá výbava za akční cenu - TUkas",
+     "result": "200"
+    },
+    {
+     "url": "https://www.tukas.cz/akcni-nabidky/dacia-hybrid-150-4x4",
+     "title": "Dacia Hybrid 150 4x4 - TUkas",
      "result": "200"
     },
     {
@@ -3293,8 +3288,13 @@
      "result": "200"
     },
     {
-     "url": "https://www.tukas.cz/akcni-nabidky/dacia-hybrid-150-4x4",
-     "title": "Dacia Hybrid 150 4x4 - TUkas",
+     "url": "https://www.tukas.cz/akcni-nabidky/renault-business-days",
+     "title": "Užitkové vozy Renault extra výhodně - TUkas",
+     "result": "200"
+    },
+    {
+     "url": "https://www.tukas.cz/akcni-nabidky/zimni-prislusenstvi-opel-se-slevou-30",
+     "title": "Zimní příslušenství Opel se slevou 30 % - TUkas",
      "result": "200"
     }
    ],
