@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-27T13:19:57+02:00",
+ "generated_at": "2026-12-28T15:19:37+02:00",
  "title": "Octavia Exclusive Selection",
- "subtitle": "Actualisation du 27/12/2026 — priorité 1.5 TSI 110 kW BVM6 ; suivi parallèle 2.0 TDI 110 kW DSG7. Octavia IV restylée à hayon uniquement.",
+ "subtitle": "Actualisation du 28/12/2026 — priorité 1.5 TSI 110 kW BVM6 ; suivi parallèle 2.0 TDI 110 kW DSG7. Octavia IV restylée à hayon uniquement.",
  "coverage": {
   "domains": 115,
   "ok": 111,
   "ko": 4,
-  "pages": 715,
+  "pages": 710,
   "own_site_ok": 100,
   "portal_ok": 51
  },
@@ -1025,11 +1025,6 @@
      "result": "200"
     },
     {
-     "url": "https://hlavacek.cz/detail-vozu.php?slug=skoda-octavia-com-sty-1-5-tsi-110kw-m6f",
-     "title": "Škoda Octavia – ojetý vůz | AUTO Hlaváček",
-     "result": "200"
-    },
-    {
      "url": "https://hlavacek.skoda-auto.cz/skladove-vozy",
      "title": "Skladov&#xE9; vozy | &#x160;koda Auto a.s.",
      "result": "200"
@@ -1050,7 +1045,7 @@
      "result": "200"
     }
    ],
-   "pages": 6,
+   "pages": 5,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -2068,11 +2063,6 @@
      "result": "200"
     },
     {
-     "url": "https://podbabska.skoda-auto.cz/ojete-vozy/skoda-octavia-rs-rs/tmbav8nx3tm021531/257787",
-     "title": "&#x160;koda Octavia RS RS | &#x160;koda Auto a.s.",
-     "result": "200"
-    },
-    {
      "url": "https://podbabska.skoda-auto.cz/ojete-vozy/skoda-octavia-scout/tmblj8nx6ry053119/267744",
      "title": "&#x160;koda Octavia Scout | &#x160;koda Auto a.s.",
      "result": "200"
@@ -2093,7 +2083,7 @@
      "result": "200"
     }
    ],
-   "pages": 16,
+   "pages": 15,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -2938,7 +2928,7 @@
      "result": "200"
     },
     {
-     "url": "https://autolouda.cz/koupit?stav%5b%5d=nove&amp;stav%5b%5d=predvadeci&amp;akcni-nabidka=ano&amp;ihned-k-odberu=ano",
+     "url": "https://autolouda.cz/koupit?stav%5b%5d=nove&amp;stav%5b%5d=predvadeci&amp;stav%5b%5d=ojete&amp;akcni-nabidka=ano&amp;razeni=4",
      "title": "Nov&#xE1; auta skladem &#x2013; 11 zna&#x10D;ek | Louda Auto&#x2B;",
      "result": "200"
     },
@@ -3021,11 +3011,6 @@
      "result": "200"
     },
     {
-     "url": "https://okim.skoda-auto.cz/skladove-vozy/skoda-octavia-top-selection/tmbaz8nx2vm032169/264139",
-     "title": "&#x160;koda Octavia Top Selection | &#x160;koda Auto a.s.",
-     "result": "200"
-    },
-    {
      "url": "https://okim.skoda-auto.cz/ojete-vozy/skoda-octavia-bussines/tmbjr8nx6sy163903/267260",
      "title": "&#x160;koda Octavia Bussines | &#x160;koda Auto a.s.",
      "result": "200"
@@ -3056,7 +3041,7 @@
      "result": "200"
     }
    ],
-   "pages": 12,
+   "pages": 11,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -3278,18 +3263,18 @@
      "result": "200"
     },
     {
-     "url": "https://www.tukas.cz/akcni-nabidky/dacia-hybrid-150-4x4",
-     "title": "Dacia Hybrid 150 4x4 - TUkas",
+     "url": "https://www.tukas.cz/akcni-nabidky/renault-business-days",
+     "title": "Užitkové vozy Renault extra výhodně - TUkas",
+     "result": "200"
+    },
+    {
+     "url": "https://www.tukas.cz/tukas-ojete-vozy/vykup-vozu",
+     "title": "Výkup vozů všech značek | Rychlé a férové jednání | TUkas Praha - TUkas",
      "result": "200"
     },
     {
      "url": "https://www.tukas.cz/akcni-nabidky/nove-volvo-xc40-xc60",
      "title": "Nové Volvo XC40 a XC60 do výroby | Volvo TUkas - TUkas",
-     "result": "200"
-    },
-    {
-     "url": "https://www.tukas.cz/akcni-nabidky/renault-business-days",
-     "title": "Užitkové vozy Renault extra výhodně - TUkas",
      "result": "200"
     },
     {
@@ -3330,8 +3315,8 @@
      "result": "200"
     },
     {
-     "url": "https://www.vistacar.cz/skladove-vozy.html?form_id=filter&znacka%5B%5D=hyundai&model%5B%5D=i30-kombi&model%5B%5D=kona&model%5B%5D=tucson",
-     "title": "Skladové vozy - VISTA car",
+     "url": "https://www.vistacar.cz/skladove-vozy-hyundai.html",
+     "title": "Skladové vozy Hyundai - VISTA car",
      "result": "200"
     },
     {
@@ -3401,12 +3386,12 @@
      "result": "200"
     },
     {
-     "url": "https://brejla.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbap7ne6j0256478/266703",
+     "url": "https://brejla.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbjk8nx0py013491/266721",
      "title": "&#x160;koda Octavia | &#x160;koda Auto a.s.",
      "result": "200"
     },
     {
-     "url": "https://brejla.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbjk8nx0py013491/266721",
+     "url": "https://brejla.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbjr7nx0my026114/267882",
      "title": "&#x160;koda Octavia | &#x160;koda Auto a.s.",
      "result": "200"
     },
@@ -3424,14 +3409,9 @@
      "url": "https://brejla.skoda-auto.cz/ojete-vozy/skoda-octavia/tmbjw0nx8ry053875/267269",
      "title": "&#x160;koda Octavia | &#x160;koda Auto a.s.",
      "result": "200"
-    },
-    {
-     "url": "https://brejla.skoda-auto.cz/ojete-vozy/skoda-octavia/tmblj0nx5py045138/266704",
-     "title": "&#x160;koda Octavia | &#x160;koda Auto a.s.",
-     "result": "200"
     }
    ],
-   "pages": 14,
+   "pages": 13,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -5253,17 +5233,12 @@
      "result": "200"
     },
     {
-     "url": "https://autoservisjindra.skoda-auto.cz/ojete-vozy/skoda-octavia-selection/tmbja8nx5ty041056/266266",
-     "title": "&#x160;koda Octavia Selection | &#x160;koda Auto a.s.",
-     "result": "200"
-    },
-    {
      "url": "https://autoservisjindra.skoda-auto.cz/ojete-vozy/skoda-octavia-top-selection/tmbjj0nx3sy006760/266693",
      "title": "&#x160;koda Octavia Top Selection | &#x160;koda Auto a.s.",
      "result": "200"
     }
    ],
-   "pages": 8,
+   "pages": 7,
    "status": "Portail Škoda accessible, site propre injoignable · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": false,
