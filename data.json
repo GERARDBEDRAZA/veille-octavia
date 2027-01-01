@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T14:30:14+02:00",
+ "generated_at": "2027-01-01T14:59:49+02:00",
  "title": "Octavia Exclusive Selection",
- "subtitle": "Actualisation du 31/12/2026 — priorité 1.5 TSI 110 kW BVM6 ; suivi parallèle 2.0 TDI 110 kW DSG7. Octavia IV restylée à hayon uniquement.",
+ "subtitle": "Actualisation du 01/01/2027 — priorité 1.5 TSI 110 kW BVM6 ; suivi parallèle 2.0 TDI 110 kW DSG7. Octavia IV restylée à hayon uniquement.",
  "coverage": {
   "domains": 115,
   "ok": 111,
@@ -875,13 +875,13 @@
      "result": "200"
     },
     {
-     "url": "https://www.autodobrovolny.cz/katalog/ojete/mg-cyberster-gt-275kw-375k-041740",
-     "title": "MG Cyberster GT (375kW/510k)/ZPR-041740 - autodobrovolny.cz",
+     "url": "https://www.autodobrovolny.cz/katalog/ojete/renault-trafic-equilibre-l2-blue-dci-150-mt6-p0888",
+     "title": "Renault Trafic Equilibre L2 Blue dCi 150 MT6/P0888 - autodobrovolny.cz",
      "result": "200"
     },
     {
-     "url": "https://www.autodobrovolny.cz/katalog/ojete/renault-trafic-equilibre-l2-blue-dci-150-mt6-p0888",
-     "title": "Renault Trafic Equilibre L2 Blue dCi 150 MT6/P0888 - autodobrovolny.cz",
+     "url": "https://www.autodobrovolny.cz/katalog/ojete/mg-cyberster-gt-275kw-375k-041740",
+     "title": "MG Cyberster GT (375kW/510k)/ZPR-041740 - autodobrovolny.cz",
      "result": "200"
     }
    ],
@@ -1025,7 +1025,12 @@
      "result": "200"
     },
     {
-     "url": "https://hlavacek.cz/detail-vozu.php?slug=skoda-octavia-1-5-tsi-85kw-selection",
+     "url": "https://hlavacek.cz/detail-vozu.php?slug=skoda-octavia-combi-exclusive-selection-2-0tdi-110kw-a7f",
+     "title": "Škoda Octavia – ojetý vůz | AUTO Hlaváček",
+     "result": "200"
+    },
+    {
+     "url": "https://hlavacek.cz/detail-vozu.php?slug=skoda-octavia-1-5tsi-110kw-selection-m6",
      "title": "Škoda Octavia – ojetý vůz | AUTO Hlaváček",
      "result": "200"
     },
@@ -1050,7 +1055,7 @@
      "result": "200"
     }
    ],
-   "pages": 6,
+   "pages": 7,
    "status": "Site propre et portail Škoda accessibles · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -1148,8 +1153,8 @@
     },
     {
      "url": "https://autoin.cz/katalog/nove-vozy",
-     "title": "Nové vozy | AUTO IN - Prodej a servis nových a ojetých vozů",
-     "result": "200"
+     "title": "https://autoin.cz/katalog/nove-vozy",
+     "result": "HTTP 429"
     },
     {
      "url": "https://autoin.cz/katalog/predvadeci-vozy",
@@ -1167,7 +1172,7 @@
      "result": "200"
     }
    ],
-   "pages": 6,
+   "pages": 5,
    "status": "Site propre accessible · contrôle partiel du stock",
    "reachable": true,
    "own_site_ok": true,
@@ -3273,18 +3278,13 @@
      "result": "200"
     },
     {
-     "url": "https://www.tukas.cz/akcni-nabidky/zimni-prislusenstvi-opel-se-slevou-30",
-     "title": "Zimní příslušenství Opel se slevou 30 % - TUkas",
-     "result": "200"
-    },
-    {
      "url": "https://www.tukas.cz/akcni-nabidky/nove-volvo-xc40-xc60",
      "title": "Nové Volvo XC40 a XC60 do výroby | Volvo TUkas - TUkas",
      "result": "200"
     },
     {
-     "url": "https://www.tukas.cz/akcni-nabidky/renault-business-days",
-     "title": "Užitkové vozy Renault extra výhodně - TUkas",
+     "url": "https://www.tukas.cz/akcni-nabidky/zimni-prislusenstvi-opel-se-slevou-30",
+     "title": "Zimní příslušenství Opel se slevou 30 % - TUkas",
      "result": "200"
     },
     {
@@ -3295,6 +3295,11 @@
     {
      "url": "https://www.tukas.cz/akcni-nabidky/program-opel-partner",
      "title": "Opel Partner - TUkas",
+     "result": "200"
+    },
+    {
+     "url": "https://www.tukas.cz/volvo/akcni-nabidky-volvo/testovaci-jizdy-volvo",
+     "title": "Testovací jízda Volvo Praha | ES90, EX90 a další modely | TUkas Malešice - TUkas",
      "result": "200"
     }
    ],
@@ -5027,7 +5032,7 @@
     {
      "url": "https://www.autodum-vrana.cz/",
      "title": "https://www.autodum-vrana.cz/",
-     "result": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+     "result": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>"
     }
    ],
    "pages": 0,
